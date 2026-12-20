@@ -1,15 +1,22 @@
-document.querySelectorAll('a[href^="#"]').forEach(link => {
+(function () {
+  var button = document.getElementById("menuBtn");
+  var nav = document.getElementById("siteNav");
+  if (!button || !nav) { return; }
 
-    link.addEventListener("click", e => {
+  function setOpen(open) {
+    nav.classList.toggle("open", open);
+    button.setAttribute("aria-expanded", open ? "true" : "false");
+  }
 
-        e.preventDefault();
+  button.addEventListener("click", function () {
+    setOpen(button.getAttribute("aria-expanded") !== "true");
+  });
 
-        document
-            .querySelector(link.getAttribute("href"))
-            .scrollIntoView({
-                behavior: "smooth"
-            });
+  nav.addEventListener("click", function (event) {
+    if (event.target.tagName === "A") { setOpen(false); }
+  });
 
-    });
-
-});
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") { setOpen(false); }
+  });
+})();

@@ -1,6 +1,6 @@
 # Personal Portfolio
 
-The source for [desiredziele.dev](https://desiredziele.dev), a lightweight portfolio presenting my software engineering projects, technical focus, and internship availability.
+The source for the live portfolio at [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/). It presents my software engineering projects, technical interests, working approach, education, and internship availability.
 
 The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. Project descriptions distinguish finished work from work in progress and include evidence and known limitations.
 
@@ -12,7 +12,6 @@ Portfolio/
 │   ├── Desire_Dziele_CV.pdf
 │   ├── favicon.svg
 │   └── og-image.svg
-├── CNAME
 ├── index.html
 ├── script.js
 ├── styles.css
@@ -27,15 +26,19 @@ No package installation is required.
 python -m http.server 8000
 ```
 
-Open <http://localhost:8000> and stop the server with `Ctrl+C`.
+Open <http://localhost:8000/> when serving the repository root. Stop the server with `Ctrl+C`.
 
 ## Deployment
 
-GitHub Pages publishes the repository root from the `master` branch. The `CNAME` file configures the custom domain `desiredziele.dev`.
+GitHub Pages publishes the repository root from the `master` branch. The site uses the default GitHub Pages project URL:
+
+<https://roslindesiredzie-hash.github.io/Portfolio/>
+
+There is no custom domain configured.
 
 1. Commit and push verified changes to `master`, or merge a reviewed pull request.
 2. Check the Pages deployment in the repository's **Actions** tab.
-3. Verify the published site at <https://desiredziele.dev>.
+3. Verify the published site and its assets at the URL above.
 
 ## Accessibility
 

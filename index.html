@@ -43,8 +43,8 @@
 
 <section class="hero wrap" id="top">
   <div class="hero-text">
-    <h1>Software I can test, explain and defend.</h1>
-    <p class="lead">I am a Computer Science student looking for a Summer 2027 software engineering internship. I enjoy understanding how software works internally and using that understanding to build reliable, efficient software. My projects show the implementation, tests, evidence and known limits.</p>
+    <h1>C++ · Algorithms · Reliable Software</h1>
+    <p class="lead">I’m a Computer Science student at the University of Łódź, building my software engineering foundations through projects in C++, algorithms, data structures, and application development. I’m seeking a paid Summer 2027 software engineering internship, particularly in C++ or systems-oriented development.</p>
     <p class="actions">
       <a class="btn primary" href="#projects">Read the evidence</a>
       <a class="btn" href="assets/Desire_Dziele_CV.pdf" download>Download CV (PDF)</a>
@@ -62,11 +62,11 @@
 </section>
 
 <section class="wrap block" id="direction" aria-labelledby="h-direction">
-  <h2 id="h-direction">Where I am heading</h2>
+  <h2 id="h-direction">Technical direction</h2>
   <div class="prose">
-    <p>I want to build software that is reliable, efficient and useful. I am interested in understanding how software works internally because that knowledge helps me make better engineering decisions.</p>
-    <p>My project work has led me to explore memory and resource management, algorithms and data structures, performance measurement, debugging and system behaviour. I enjoy moving from understanding a problem to implementing a solution, testing it, and improving it based on evidence.</p>
-    <p>I am still exploring where to specialise. C++, systems-oriented development and backend engineering are areas I want to learn more about. My project experience so far comes from university coursework and personal work; I have not yet held a professional software engineering role.</p>
+    <p>What interests me most about programming is understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable.</p>
+    <p>Most of my project work has focused on C++17: custom linear containers, tree structures, sorting algorithms, and record matching. These projects have involved resource ownership, copy and move semantics, algorithmic complexity, automated testing, and reproducible benchmarking.</p>
+    <p>I have also developed a full-stack application using Angular, TypeScript, Express.js, and SQLite. My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. Systems-oriented development, Linux, embedded software, and performance engineering are interests I want to explore further, not specialisations I claim already.</p>
   </div>
 </section>
 
@@ -77,11 +77,11 @@
   <article class="record">
     <header>
       <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom-Linear-Containers</a></h3>
-      <p class="stack">C++17, CMake, Catch2, GitHub Actions</p>
+      <p class="stack">C++17, CMake, Catch2, CTest, GitHub Actions</p>
     </header>
     <dl>
       <div class="row"><dt>Claim</dt><dd>A dynamic array and a linked list that own their memory correctly.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five with copy and move semantics, documented exception-safety guarantees, Catch2 tests run through CTest, and CI on Ubuntu and Windows. Tagged releases v1.0.0 and v1.1.0, MIT licence.</dd></div>
+      <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five semantics, deep-copy and move operations, custom iteration, documented exception-safety guarantees, and operations including searching, reversal, rotation, and range erasure. Catch2 tests run through CTest, with CI on Ubuntu and Windows.</dd></div>
       <div class="row limits"><dt>Limits</dt><dd>Stores <code>int</code> only; templates are my next step. AddressSanitizer runs locally and is not yet part of CI.</dd></div>
     </dl>
   </article>
@@ -93,8 +93,20 @@
     </header>
     <dl>
       <div class="row"><dt>Claim</dt><dd>Six sorting algorithms and <code>std::sort</code> compared fairly across five kinds of input.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Random, sorted, reversed, nearly sorted and duplicate-heavy inputs up to 1,000,000 elements. Fixed seed, warm-up run, rotated execution order, median and interquartile range, and every output checked against a sorted copy. Tests and CI, MIT licence.</dd></div>
+      <div class="row evidence"><dt>Evidence</dt><dd>Random, sorted, reversed, nearly sorted and duplicate-heavy inputs. Fixed seeds, warm-up runs, rotated execution order, median and interquartile-range analysis, and correctness checks. Automated tests and CI.</dd></div>
       <div class="row limits"><dt>Limits</dt><dd>Bubble and insertion sort stop at 10,000 elements. The full benchmark is not run in CI, and the timings belong to the machine that produced them.</dd></div>
+    </dl>
+  </article>
+
+  <article class="record">
+    <header>
+      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
+      <p class="stack">C++17, Catch2, CMake, GitHub Actions</p>
+    </header>
+    <dl>
+      <div class="row"><dt>Claim</dt><dd>Rebuilds 16-digit card records from two partial dumps, comparing merge sort with counting sort.</dd></div>
+      <div class="row evidence"><dt>Evidence</dt><dd>Implemented Merge Sort and a Counting Sort approach over a fixed key range. Input validation and tests cover matching behaviour, duplicate keys, empty input, and missing data. Benchmark preflight checks that both approaches produce equivalent results.</dd></div>
+      <div class="row limits"><dt>Limits</dt><dd>The course data is not in the repository, so the benchmark needs the course files to run.</dd></div>
     </dl>
   </article>
 
@@ -107,18 +119,6 @@
       <div class="row"><dt>Claim</dt><dd>Binary search trees, AVL trees and ternary trees measured against <code>std::set</code>.</dd></div>
       <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five on all three trees, invariant checks after every operation in the tests, and all four AVL rotation cases covered. A fixed seed is written into every CSV row; timing uses <code>std::chrono</code> in a Release build, with CI and a reproducible-benchmark workflow.</dd></div>
       <div class="row limits"><dt>Limits</dt><dd>Ternary-tree deletion is not implemented. The balanced variants need all keys in advance, so they are not comparable to an online balanced tree. Keys are sequential integers only.</dd></div>
-    </dl>
-  </article>
-
-  <article class="record">
-    <header>
-      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
-      <p class="stack">C++17, Catch2, CMake, GitHub Actions</p>
-    </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>Rebuilds 16-digit card records from two partial dumps, comparing merge sort with counting sort.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Counting sort over a fixed key range of 720,000 gives a linear-time path. The benchmark checks that both algorithms produce identical records before it times them. Tests cover empty input, unequal sizes and duplicate keys. CI, MIT licence.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>The course data is not in the repository, so the benchmark needs the course files to run.</dd></div>
     </dl>
   </article>
 
@@ -159,7 +159,7 @@
   <div class="skills">
     <div>
       <h3>Used in my projects</h3>
-      <p>C++17, Python, TypeScript, JavaScript, SQL. Git and GitHub, CMake and CTest, Catch2, GitHub Actions, GDB, Linux. Angular, Express.js, SQLite, Vitest, Supertest. Matplotlib for plotting results.</p>
+      <p>C++17, Python, TypeScript, JavaScript, SQL. Data structures, algorithms, object-oriented programming, RAII, Rule of Five, copy and move semantics, memory and resource ownership. CMake, CTest, Catch2, Git, GitHub Actions, Linux (WSL), GDB, Angular, Express.js, SQLite, Vitest, Supertest, and Matplotlib.</p>
     </div>
     <div>
       <h3>From coursework</h3>
@@ -197,7 +197,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>© 2026 Désiré Roslin Dziele. Plain HTML and CSS, no frameworks and no trackers.</p>
+    <p>© 2026 Désiré Roslin Dziele. Built with plain HTML, CSS, and JavaScript; no trackers.</p>
   </div>
 </footer>
 

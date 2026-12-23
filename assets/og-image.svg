@@ -1,13 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">Désiré Roslin Dziele — C++ Software Engineering</title>
-  <desc id="desc">Portfolio preview focused on C++, systems, algorithms and testing.</desc>
-  <rect width="1200" height="630" fill="#0f1a22"/>
-  <rect x="70" y="70" width="1060" height="490" rx="28" fill="#15232d" stroke="#344a59" stroke-width="3"/>
-  <rect x="105" y="115" width="12" height="390" rx="6" fill="#5fd3a2"/>
-  <text x="155" y="210" fill="#e6edf0" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700">DÉSIRÉ ROSLIN DZIELE</text>
-  <text x="158" y="300" fill="#5fd3a2" font-family="Arial, Helvetica, sans-serif" font-size="31">C++ SOFTWARE ENGINEERING</text>
-  <text x="158" y="350" fill="#e6edf0" font-family="Arial, Helvetica, sans-serif" font-size="31">Systems · Algorithms · Testing</text>
-  <path d="M158 410H1040" stroke="#344a59" stroke-width="2"/>
-  <text x="158" y="465" fill="#a3b3bf" font-family="Arial, Helvetica, sans-serif" font-size="23">Computer Science student · University of Łódź</text>
-  <text x="158" y="515" fill="#e6edf0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Portfolio · Projects · Evidence</text>
+  <title id="title">Désiré Roslin Dziele — C++ Algorithms and Reliable Software</title>
+  <desc id="desc">Portfolio preview: C++17, algorithms, data structures, testing and benchmarking.</desc>
+  <rect width="1200" height="630" fill="#101B2D"/>
+  <g stroke="#25364A" stroke-width="2" opacity=".8">
+    <path d="M0 130H1200M0 250H1200M0 370H1200M0 490H1200M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/>
+  </g>
+  <rect x="76" y="76" width="1048" height="478" rx="20" fill="#101B2D" stroke="#25364A" stroke-width="2"/>
+  <rect x="112" y="118" width="8" height="390" rx="4" fill="#48B7A5"/>
+  <text x="160" y="205" fill="#F4F6F8" font-family="Inter, Arial, Helvetica, sans-serif" font-size="54" font-weight="700">DÉSIRÉ ROSLIN DZIELE</text>
+  <text x="160" y="295" fill="#48B7A5" font-family="Inter, Arial, Helvetica, sans-serif" font-size="38" font-weight="600">C++ · Algorithms · Reliable Software</text>
+  <text x="160" y="365" fill="#F4F6F8" font-family="Inter, Arial, Helvetica, sans-serif" font-size="28">C++17 · Data Structures · Testing &amp; Benchmarking</text>
+  <path d="M160 415H1040" stroke="#25364A" stroke-width="2"/>
+  <text x="160" y="475" fill="#CBD5E1" font-family="Inter, Arial, Helvetica, sans-serif" font-size="25">Computer Science student · University of Łódź</text>
+  <text x="160" y="515" fill="#CBD5E1" font-family="Inter, Arial, Helvetica, sans-serif" font-size="22">Seeking a paid Summer 2027 software engineering internship</text>
 </svg>

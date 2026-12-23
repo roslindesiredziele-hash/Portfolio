@@ -1,8 +1,10 @@
 # Personal Portfolio
 
-The source for the live portfolio at [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/). It presents my software engineering projects, technical interests, working approach, education, and internship availability.
+The source for the live portfolio at [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/). It presents my C++-focused software engineering profile, completed projects, technical interests, education, and Summer 2027 internship objective.
 
-The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. Project descriptions distinguish finished work from work in progress and include evidence and known limitations.
+The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. Project descriptions distinguish completed work from work in progress and explain evidence and known limitations.
+
+The public presentation is aligned with my [LinkedIn profile](https://www.linkedin.com/in/roslindesziele/) and [GitHub profile](https://github.com/roslindesiredziele-hash): C++17, algorithms and data structures, testing, benchmarking, and reliable software. Systems programming, Linux, embedded development, and performance engineering are presented as areas of interest rather than established specialisations.
 
 ## Project structure
 
@@ -30,11 +32,9 @@ Open <http://localhost:8000/> when serving the repository root. Stop the server 
 
 ## Deployment
 
-GitHub Pages publishes the repository root from the `master` branch. The site uses the default GitHub Pages project URL:
+GitHub Pages publishes the repository root from the `master` branch:
 
-<https://roslindesiredzie-hash.github.io/Portfolio/>
-
-There is no custom domain configured.
+<https://roslindesiredziele-hash.github.io/Portfolio/>
 
 1. Commit and push verified changes to `master`, or merge a reviewed pull request.
 2. Check the Pages deployment in the repository's **Actions** tab.

@@ -84,10 +84,11 @@
 </section>
 
 <section class="wrap block" id="projects" aria-labelledby="h-projects">
-  <h2 id="h-projects">Finished projects</h2>
-  <p class="section-note">Each project is written up the same way: what it claims, what backs the claim, and what it does not cover.</p>
+  <h2 id="h-projects">Selected projects</h2>
+  <p class="section-note">Project preview cards link directly to the source repositories. Each write-up separates implementation evidence from known limitations.</p>
 
   <article class="record">
+    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers" aria-label="Open Custom Linear Containers repository"><img src="assets/projects/custom-linear-containers.svg" alt="Custom Linear Containers: dynamic array blocks and a linked list" width="1200" height="675" loading="lazy"></a>
     <header>
       <p class="index" aria-hidden="true">01</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom-Linear-Containers</a></h3>
@@ -106,6 +107,7 @@
   </article>
 
   <article class="record">
+    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/Tree-Museum" aria-label="Open Tree Museum repository"><img src="assets/projects/tree-museum.svg" alt="Tree Museum: binary search tree with connected nodes" width="1200" height="675" loading="lazy"></a>
     <header>
       <p class="index" aria-hidden="true">02</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">sorting-benchmark-suite</a></h3>
@@ -124,6 +126,7 @@
   </article>
 
   <article class="record">
+    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite" aria-label="Open Sorting Benchmark Suite repository"><img src="assets/projects/sorting-benchmark-suite.svg" alt="Sorting Benchmark Suite: ascending bars representing measured runtimes" width="1200" height="675" loading="lazy"></a>
     <header>
       <p class="index" aria-hidden="true">03</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree-Museum</a></h3>
@@ -142,6 +145,7 @@
   </article>
 
   <article class="record">
+    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/credit-card-record-matching" aria-label="Open Credit Card Record Matching repository"><img src="assets/projects/credit-card-record-matching.svg" alt="Credit Card Record Matching: two record rows aligned by a composite key" width="1200" height="675" loading="lazy"></a>
     <header>
       <p class="index" aria-hidden="true">04</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
@@ -159,21 +163,21 @@
     </div>
   </article>
 
-  <!-- This card describes the upgraded app (pets, authentication, filters). Publish it only after the upgrade is merged and its tests pass; until then use the previous wording. -->
-  <article class="record">
+    <article class="record">
+    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade" aria-label="Open Person Management System repository"><img src="assets/projects/person-management-system.svg" alt="Person Management System: a people and pets management dashboard" width="1200" height="675" loading="lazy"></a>
     <header>
       <p class="index" aria-hidden="true">05</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system">person-management-system</a></h3>
+      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System · upgrade branch</a></h3>
       <p class="stack">Angular, Express.js, SQLite, TypeScript, Vitest</p>
     </header>
     <div class="body">
       <ul class="proof" aria-label="Key facts">
-        <li>REST API for people and pets</li><li>token authentication</li><li>filters and pagination</li><li>responsive interface</li>
+        <li>People and pet CRUD</li><li>Bearer-token authentication</li><li>Backend + Angular tests</li><li>CI passed on upgrade branch</li>
       </ul>
       <dl>
-        <div class="row"><dt>Claim</dt><dd>A full-stack application for people and their pets, with a tested REST API.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Angular interface to create, search, filter, sort, paginate, edit and delete; tables become cards on small screens. Express API with Bearer-token sign-in and server-side filtering. Backend tests with Vitest and Supertest against an in-memory SQLite database, Angular interaction tests, and CI.</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>A learning project: any signed-in user can change any record, registration is open by default, and the interface filters in the browser while the API also supports server-side filters.</dd></div>
+        <div class="row"><dt>Claim</dt><dd>A full-stack application for people and their pets, with public read access and authenticated write operations.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Angular interface to create, search, filter, sort, paginate, edit and delete; tables become cards on small screens. Express API with Bearer-token sign-in, server-side filtering, password hashing, and a transactional legacy-data migration. Backend tests with Vitest and Supertest against in-memory SQLite, Angular interaction tests, and a successful GitHub Actions run on the upgrade branch (26 December 2026).</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>A learning project, not a production multi-user system: any signed-in user can change any record; there are no roles or per-record ownership checks. Registration is open by default. Tokens are held in browser localStorage and are not revocable before expiry. The UI filters locally while the API also supports server-side filtering.</dd></div>
       </dl>
     </div>
   </article>

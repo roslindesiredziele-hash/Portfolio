@@ -138,14 +138,43 @@ h3 { margin: 0 0 0.35rem; font-family: var(--serif); font-weight: 600; font-size
 .project-card {
   display: grid;
   grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: stretch;
+  min-width: 0;
   overflow: hidden;
   background: var(--panel);
   border: 1px solid var(--rule);
   border-radius: 12px;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
-.project-media { display: block; min-height: 100%; background: #07172b; }
-.project-media img { display: block; width: 100%; height: 100%; min-height: 15rem; object-fit: cover; }
-.project-copy { align-self: center; padding: clamp(1.2rem, 3vw, 2rem); }
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 28px rgb(15 26 34 / 12%);
+}
+.project-media {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  min-width: 0;
+  min-height: 0;
+  padding: 0.75rem;
+  background: #07172b;
+}
+.project-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+.project-copy {
+  align-self: stretch;
+  min-width: 0;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  overflow-wrap: anywhere;
+}
 .project-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1rem; margin-bottom: 0.45rem; }
 .project-meta .index { margin: 0; font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
 .project-meta .stack { font-size: 0.88rem; }
@@ -189,7 +218,6 @@ h3 { margin: 0 0 0.35rem; font-family: var(--serif); font-weight: 600; font-size
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
   .project-card { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); }
-  .project-media img { min-height: 100%; }
 }
 
 /* Phone */
@@ -205,7 +233,8 @@ h3 { margin: 0 0 0.35rem; font-family: var(--serif); font-weight: 600; font-size
   .js nav.open { display: flex; }
   .js nav a { padding: 0.6rem 0; }
   .project-card { grid-template-columns: 1fr; }
-  .project-media img { aspect-ratio: 16 / 9; min-height: 0; }
+  .project-media { aspect-ratio: 16 / 9; }
+  .project-media img { aspect-ratio: 16 / 9; }
   .project-copy { padding: 1.2rem; }
   .facts div { grid-template-columns: 1fr; gap: 0.1rem; }
   .actions .btn { flex: 1 1 100%; }
@@ -227,4 +256,9 @@ h3 { margin: 0 0 0.35rem; font-family: var(--serif); font-weight: 600; font-size
   .site-header, .skip, .actions, .cells { display: none; }
   body { color: #000; background: #fff; }
   .project-card, .unfinished { break-inside: avoid; }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card { transition: none; }
 }

@@ -1,16 +1,34 @@
 # Personal Portfolio
 
-Source for the live portfolio: [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/).
+Live site: [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/).
 
-The site presents my software engineering projects, technical direction, skills, education, and Summer 2027 internship objective. Its project section uses consistent visual cards: a project illustration, repository link, technology stack, evidence, and scope limitations. The Person Management System card links directly to the public `upgrade` branch and labels it as not yet merged into the repository's default `master` branch.
+This repository contains the source for my software engineering portfolio: technical direction, selected projects, implementation evidence, scope limitations, skills, education and contact details. It is designed to stay consistent with the project cards on my GitHub profile and the technical information on LinkedIn.
 
-The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. Project descriptions distinguish completed work from work in progress and avoid presenting interests as established specialisations.
+## Project presentation
 
-The public presentation is aligned with my [LinkedIn profile](https://www.linkedin.com/in/roslindesziele/) and [GitHub profile](https://github.com/roslindesiredziele-hash): C++17, algorithms and data structures, testing, benchmarking, and reliable software. Systems programming, Linux, embedded development, and performance engineering are areas I want to explore further.
+The Projects section uses five responsive cards. Each card includes a custom SVG illustration, repository link, technology stack, concise implementation summary, evidence and known limitations:
+
+1. Custom Linear Containers
+2. Tree Museum
+3. Sorting Benchmark Suite
+4. Credit Card Record Matching
+5. Person Management System
+
+The Person Management System links to the repository's master branch. Its README documents the API, authentication, database design, migration, tests, configuration and security limitations.
+
+Cards use a two-column image/content layout on larger screens and a stacked layout on phones. Illustrations use object-fit: contain so the full artwork remains visible; card height follows its content instead of clipping the text. Cards also have hover and keyboard-focus feedback, with reduced-motion preferences respected.
+
+## Technology
+
+- Semantic HTML
+- CSS Grid and responsive media queries
+- Plain JavaScript for the mobile navigation
+- SVG project illustrations
+- No frontend framework, package installation, build step, analytics or third-party tracking scripts
 
 ## Project structure
 
-```text
+~~~text
 Portfolio/
 ├── assets/
 │   ├── Desire_Dziele_CV.pdf
@@ -28,33 +46,37 @@ Portfolio/
 ├── script.js
 ├── styles.css
 └── README.md
-```
+~~~
 
 ## Run locally
 
-No package installation is required.
+No dependencies are required. From the repository root:
 
-```bash
+~~~bash
 python -m http.server 8000
-```
+~~~
 
-Open <http://localhost:8000/> when serving the repository root. Stop the server with `Ctrl+C`.
+Open http://localhost:8000. Stop the server with Ctrl+C.
 
 ## Deployment
 
-GitHub Pages publishes the repository root from the `master` branch:
+GitHub Pages publishes the repository root from the master branch:
 
-<https://roslindesiredziele-hash.github.io/Portfolio/>
+[Portfolio website](https://roslindesiredziele-hash.github.io/Portfolio/)
 
-1. Commit and push verified changes to `master`, or merge a reviewed pull request.
-2. Check the Pages deployment in the repository's **Actions** tab.
-3. Verify the published site and its assets at the URL above.
+After pushing a change, check the repository's Actions tab for the Pages deployment, then verify the live page and its assets. A clean Git working tree confirms that local changes have been committed; it does not by itself confirm that GitHub Pages has finished deploying.
 
-## Accessibility
+## Accessibility and responsive behaviour
 
 - A skip link lets keyboard users bypass navigation.
-- The mobile menu exposes `aria-expanded` and `aria-controls`.
-- Navigation remains visible if JavaScript is unavailable; the collapsible menu is enabled only after its handlers initialize.
-- Pressing `Escape` closes an open mobile menu and returns focus to the Menu button.
+- The mobile menu exposes aria-expanded and aria-controls.
+- Navigation remains available if JavaScript is unavailable.
+- Pressing Escape closes an open mobile menu and returns focus to the Menu button.
 - Project illustrations have descriptive alternative text.
-- Visible keyboard focus styles and reduced-motion preferences are respected.
+- Project cards respond to hover and keyboard focus.
+- Visible focus styles and reduced-motion preferences are respected.
+- On narrow screens, project cards stack vertically so the full text remains readable.
+
+## Content policy
+
+Project descriptions distinguish completed work from work in progress. Test counts, technologies and implementation claims should be updated only after checking the relevant repository and test/build evidence. Known limitations are shown rather than hidden.

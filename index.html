@@ -79,13 +79,13 @@
   <div class="prose">
     <p>What interests me most about programming is understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable.</p>
     <p>Most of my project work has focused on C++17: custom linear containers, tree structures, sorting algorithms and record matching. These projects involve resource ownership, copy and move semantics, algorithmic complexity, automated testing and reproducible benchmarking.</p>
-    <p>I have also built a full-stack application with Angular, TypeScript, Express.js and SQLite. My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. Systems-oriented development, Linux, embedded software and performance engineering are interests I want to explore further, not specialisations I claim already.</p>
+    <p>I have also built a full-stack application with Angular, TypeScript, Express.js and better-sqlite3. My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. Systems-oriented development, Linux, embedded software and performance engineering are interests I want to explore further, not specialisations I claim already.</p>
   </div>
 </section>
 
 <section class="wrap block" id="projects" aria-labelledby="h-projects">
   <h2 id="h-projects">Selected projects</h2>
-  <p class="section-note">Visual project cards pair concise descriptions with evidence and honest scope limits. Four C++ projects are completed; the Person Management System's expanded full-stack implementation is on the public <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">upgrade branch</a>, not yet merged into the default branch.</p>
+  <p class="section-note">Visual project cards pair concise descriptions with evidence and honest scope limits. Four C++ projects are completed; the Person Management System is also included on the repository's <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">master branch</a>.</p>
 
   <div class="project-grid">
     <article class="project-card">
@@ -145,13 +145,13 @@
     </article>
 
     <article class="project-card">
-      <a class="project-media" href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade" aria-label="Open Person Management System upgrade branch on GitHub">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master" aria-label="Open Person Management System on GitHub">
         <img src="assets/projects/person-management-system.svg" alt="Illustration of a people and pets management dashboard." loading="lazy" width="1200" height="675">
       </a>
       <div class="project-copy">
         <div class="project-meta"><span class="index">05</span><p class="stack">TypeScript · Angular · Express.js · better-sqlite3 · Vitest · Supertest</p></div>
-        <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System</a></h3>
-        <p class="branch-note">Expanded implementation · <strong>upgrade branch</strong> (not yet merged into <code>master</code>)</p>
+        <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/master">Person Management System</a></h3>
+        <p class="branch-note">Full-stack implementation · <strong>master branch</strong></p>
         <p class="project-summary">A full-stack application for people and pets, with public read access and authenticated write operations, filtering, sorting and pagination.</p>
         <ul class="proof"><li>43 backend tests passed</li><li>32 frontend tests passed</li><li>npm audit: 0 findings</li><li>Backend and Angular CI builds passed</li></ul>
         <p class="project-evidence"><strong>Evidence:</strong> Express REST API, signed Bearer-token authentication, SQLite foreign keys and migration tests; Angular people and pets views, login, and responsive layout.</p>

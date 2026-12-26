@@ -85,108 +85,86 @@
 
 <section class="wrap block" id="projects" aria-labelledby="h-projects">
   <h2 id="h-projects">Selected projects</h2>
-  <p class="section-note">Project preview cards link directly to the source repositories. Each write-up separates implementation evidence from known limitations.</p>
+  <p class="section-note">Visual project cards pair concise descriptions with evidence and honest scope limits. Four C++ projects are completed; the Person Management System's expanded full-stack implementation is on the public <a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">upgrade branch</a>, not yet merged into the default branch.</p>
 
-  <article class="record">
-    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers" aria-label="Open Custom Linear Containers repository"><img src="assets/projects/custom-linear-containers.svg" alt="Custom Linear Containers: dynamic array blocks and a linked list" width="1200" height="675" loading="lazy"></a>
-    <header>
-      <p class="index" aria-hidden="true">01</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom-Linear-Containers</a></h3>
-      <p class="stack">C++17, CMake, Catch2, CTest, GitHub Actions</p>
-    </header>
-    <div class="body">
-      <ul class="proof" aria-label="Key facts">
-        <li>78 test cases</li><li>241 assertions</li><li>Ubuntu and Windows CI</li><li>Releases v1.0.0 and v1.1.0</li>
-      </ul>
-      <dl>
-        <div class="row"><dt>Claim</dt><dd>A dynamic array and a linked list that own their memory correctly.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five with deep-copy and move operations, documented exception-safety guarantees, and, on the dynamic array, pointer-based iterators, searching, reversal, rotation and range erasure. Catch2 tests run through CTest.</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>Stores <code>int</code> only; templates are my next step. The linked list has no iterators. AddressSanitizer runs locally and is not yet part of CI.</dd></div>
-      </dl>
-    </div>
-  </article>
+  <div class="project-grid">
+    <article class="project-card">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers" aria-label="Open Custom Linear Containers on GitHub">
+        <img src="assets/projects/custom-linear-containers.svg" alt="Illustration of a dynamic array and linked-list nodes." loading="lazy" width="1200" height="675">
+      </a>
+      <div class="project-copy">
+        <div class="project-meta"><span class="index">01</span><p class="stack">C++17 · CMake · Catch2 · CTest · GitHub Actions</p></div>
+        <h3><a href="https://github.com/roslindesiredzie-hash/Custom-Linear-Containers">Custom Linear Containers</a></h3>
+        <p class="project-summary">Implemented a dynamic contiguous array (<code>Vec</code>) and a singly linked list, focusing on manual memory management, resource ownership and container behaviour.</p>
+        <ul class="proof"><li>78 test cases</li><li>241 assertions</li><li>Ubuntu and Windows CI</li><li>v1.0.0 and v1.1.0 releases</li></ul>
+        <p class="project-evidence"><strong>Evidence:</strong> Rule of Five, deep-copy and move operations, documented exception-safety guarantees, pointer-based array iterators, searching, reversal, rotation and range erasure.</p>
+        <p class="project-limits"><strong>Scope:</strong> Stores <code>int</code> only; templates are a next step. The linked list has no iterators. AddressSanitizer is used locally, not in CI.</p>
+      </div>
+    </article>
 
-  <article class="record">
-    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/Tree-Museum" aria-label="Open Tree Museum repository"><img src="assets/projects/tree-museum.svg" alt="Tree Museum: binary search tree with connected nodes" width="1200" height="675" loading="lazy"></a>
-    <header>
-      <p class="index" aria-hidden="true">02</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">sorting-benchmark-suite</a></h3>
-      <p class="stack">C++17, Python, Matplotlib, CMake</p>
-    </header>
-    <div class="body">
-      <ul class="proof" aria-label="Key facts">
-        <li>5 input types</li><li>up to 1,000,000 elements</li><li>median and IQR</li><li>MIT licence</li>
-      </ul>
-      <dl>
-        <div class="row"><dt>Claim</dt><dd>Six sorting algorithms and <code>std::sort</code> compared fairly across five kinds of input.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Random, sorted, reversed, nearly sorted and duplicate-heavy inputs. Fixed seeds, warm-up runs, rotated execution order, and every output checked against a sorted copy outside the timed region. Automated tests and CI.</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>Bubble and insertion sort stop at 10,000 elements. The full benchmark is not run in CI, and the timings belong to the machine that produced them.</dd></div>
-      </dl>
-    </div>
-  </article>
+    <article class="project-card">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/Tree-Museum" aria-label="Open Tree Museum on GitHub">
+        <img src="assets/projects/tree-museum.svg" alt="Illustration of a binary search tree with connected nodes." loading="lazy" width="1200" height="675">
+      </a>
+      <div class="project-copy">
+        <div class="project-meta"><span class="index">02</span><p class="stack">C++17 · CMake · Python · Benchmarking</p></div>
+        <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree Museum</a></h3>
+        <p class="project-summary">Implemented and studied binary search trees, AVL trees and ternary trees, with experiments comparing selected operations and tree height against <code>std::set</code>.</p>
+        <ul class="proof"><li>4 AVL rotation cases tested</li><li>Fixed-seed benchmark data</li><li>Release build and CI</li></ul>
+        <p class="project-evidence"><strong>Evidence:</strong> Rule of Five ownership across the tree implementations, AVL rotations, invariant checks after operations, and reproducible timing with <code>std::chrono</code>.</p>
+        <p class="project-limits"><strong>Scope:</strong> Ternary-tree deletion is not implemented. Balanced variants require all keys in advance; keys are sequential integers.</p>
+      </div>
+    </article>
 
-  <article class="record">
-    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite" aria-label="Open Sorting Benchmark Suite repository"><img src="assets/projects/sorting-benchmark-suite.svg" alt="Sorting Benchmark Suite: ascending bars representing measured runtimes" width="1200" height="675" loading="lazy"></a>
-    <header>
-      <p class="index" aria-hidden="true">03</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree-Museum</a></h3>
-      <p class="stack">C++17, CMake, Python</p>
-    </header>
-    <div class="body">
-      <ul class="proof" aria-label="Key facts">
-        <li>4 AVL rotation cases tested</li><li>fixed seed in every CSV row</li><li>Release build and CI</li>
-      </ul>
-      <dl>
-        <div class="row"><dt>Claim</dt><dd>Binary search trees, AVL trees and ternary trees measured against <code>std::set</code>.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five on all three trees, invariant checks after every operation in the tests, timing with <code>std::chrono</code> in a Release build, and a reproducible-benchmark workflow in CI.</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>Ternary-tree deletion is not implemented. The balanced variants need all keys in advance, so they are not comparable to an online balanced tree. Keys are sequential integers only.</dd></div>
-      </dl>
-    </div>
-  </article>
+    <article class="project-card">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite" aria-label="Open Sorting Benchmark Suite on GitHub">
+        <img src="assets/projects/sorting-benchmark-suite.svg" alt="Illustration of sorting algorithm benchmark bars." loading="lazy" width="1200" height="675">
+      </a>
+      <div class="project-copy">
+        <div class="project-meta"><span class="index">03</span><p class="stack">C++17 · Python · Matplotlib · CMake</p></div>
+        <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">Sorting Benchmark Suite</a></h3>
+        <p class="project-summary">Compared Bubble, Insertion, Merge, Quick, Heap and Shell Sort with <code>std::sort</code> across five input distributions.</p>
+        <ul class="proof"><li>5 input types</li><li>Up to 1,000,000 elements</li><li>Median and IQR</li><li>CSV output</li></ul>
+        <p class="project-evidence"><strong>Evidence:</strong> Fixed seeds, warm-ups, rotated execution order, correctness checks outside timed regions, automated tests and CI.</p>
+        <p class="project-limits"><strong>Scope:</strong> Bubble and insertion sort stop at 10,000 elements. Full benchmarks are not run in CI; timings depend on the machine.</p>
+      </div>
+    </article>
 
-  <article class="record">
-    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/credit-card-record-matching" aria-label="Open Credit Card Record Matching repository"><img src="assets/projects/credit-card-record-matching.svg" alt="Credit Card Record Matching: two record rows aligned by a composite key" width="1200" height="675" loading="lazy"></a>
-    <header>
-      <p class="index" aria-hidden="true">04</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
-      <p class="stack">C++17, Catch2, CMake, GitHub Actions</p>
-    </header>
-    <div class="body">
-      <ul class="proof" aria-label="Key facts">
-        <li>Merge sort vs counting sort</li><li>identical-result preflight</li><li>CI and MIT licence</li>
-      </ul>
-      <dl>
-        <div class="row"><dt>Claim</dt><dd>Rebuilds 16-digit card records from two partial dumps, comparing merge sort with counting sort.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Merge sort and a counting-sort approach over a fixed key range. Tests cover matching behaviour, duplicate keys and empty input, and a benchmark preflight checks that both approaches produce the same result before timing.</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>The course data is not in the repository, so the benchmark needs the course files to run.</dd></div>
-      </dl>
-    </div>
-  </article>
+    <article class="project-card">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/credit-card-record-matching" aria-label="Open Credit Card Record Matching on GitHub">
+        <img src="assets/projects/credit-card-record-matching.svg" alt="Illustration of two record streams being matched into one ordered result." loading="lazy" width="1200" height="675">
+      </a>
+      <div class="project-copy">
+        <div class="project-meta"><span class="index">04</span><p class="stack">C++17 · Catch2 · CMake · GitHub Actions</p></div>
+        <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">Credit Card Record Matching</a></h3>
+        <p class="project-summary">Reconstructed records from two partial datasets, comparing merge sort and counting sort approaches using a composite key.</p>
+        <ul class="proof"><li>Merge sort vs counting sort</li><li>Composite-key matching</li><li>Correctness tests and CI</li></ul>
+        <p class="project-evidence"><strong>Evidence:</strong> Input validation, tests for duplicate keys, empty input and missing data, plus a benchmark preflight that checks both approaches produce equivalent results.</p>
+        <p class="project-limits"><strong>Scope:</strong> The course-provided dataset is not included, so the benchmark requires those external files.</p>
+      </div>
+    </article>
 
-    <article class="record">
-    <a class="project-preview" href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade" aria-label="Open Person Management System repository"><img src="assets/projects/person-management-system.svg" alt="Person Management System: a people and pets management dashboard" width="1200" height="675" loading="lazy"></a>
-    <header>
-      <p class="index" aria-hidden="true">05</p>
-      <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System · upgrade branch</a></h3>
-      <p class="stack">Angular, Express.js, SQLite, TypeScript, Vitest</p>
-    </header>
-    <div class="body">
-      <ul class="proof" aria-label="Key facts">
-        <li>People and pet CRUD</li><li>Bearer-token authentication</li><li>Backend + Angular tests</li><li>CI passed on upgrade branch</li>
-      </ul>
-      <dl>
-        <div class="row"><dt>Claim</dt><dd>A full-stack application for people and their pets, with public read access and authenticated write operations.</dd></div>
-        <div class="row evidence"><dt>Evidence</dt><dd>Angular interface to create, search, filter, sort, paginate, edit and delete; tables become cards on small screens. Express API with Bearer-token sign-in, server-side filtering, password hashing, and a transactional legacy-data migration. Backend tests with Vitest and Supertest against in-memory SQLite, Angular interaction tests, and a successful GitHub Actions run on the upgrade branch (26 December 2026).</dd></div>
-        <div class="row limits"><dt>Limits</dt><dd>A learning project, not a production multi-user system: any signed-in user can change any record; there are no roles or per-record ownership checks. Registration is open by default. Tokens are held in browser localStorage and are not revocable before expiry. The UI filters locally while the API also supports server-side filtering.</dd></div>
-      </dl>
-    </div>
-  </article>
+    <article class="project-card">
+      <a class="project-media" href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade" aria-label="Open Person Management System upgrade branch on GitHub">
+        <img src="assets/projects/person-management-system.svg" alt="Illustration of a people and pets management dashboard." loading="lazy" width="1200" height="675">
+      </a>
+      <div class="project-copy">
+        <div class="project-meta"><span class="index">05</span><p class="stack">TypeScript · Angular · Express.js · SQLite · Vitest · Supertest</p></div>
+        <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system/tree/upgrade">Person Management System</a></h3>
+        <p class="branch-note">Expanded implementation · <strong>upgrade branch</strong> (not yet merged into <code>master</code>)</p>
+        <p class="project-summary">A full-stack application for people and pets, with public read access and authenticated write operations, filtering, sorting and pagination.</p>
+        <ul class="proof"><li>33 backend tests passed</li><li>30 frontend tests passed</li><li>Backend and Angular builds passed locally</li></ul>
+        <p class="project-evidence"><strong>Evidence:</strong> Express REST API, signed Bearer-token authentication, SQLite foreign keys and migration tests; Angular people and pets views, login, and responsive layout.</p>
+        <p class="project-limits"><strong>Scope:</strong> Any signed-in user can modify any record; browser tokens use localStorage; rate limiting is in-memory. These are documented learning-project limitations.</p>
+      </div>
+    </article>
+  </div>
 
   <aside class="unfinished" aria-labelledby="h-wip">
-    <h3 id="h-wip">Still in progress, so not counted as evidence</h3>
+    <h3 id="h-wip">Still in progress, so not counted as completed project evidence</h3>
     <ul>
-      <li><a href="https://github.com/roslindesiredziele-hash/Kanban-Board">Kanban-Board</a>: an Express and SQLite backend with users, projects and memberships, where project creation is transactional. It has no tests and no frontend yet.</li>
-      <li><a href="https://github.com/roslindesiredziele-hash/cvrptw">cvrptw</a>: an early C++ prototype for a planned bachelor’s thesis on vehicle routing with time windows. It holds data structures and distance calculation only; there is no solver.</li>
+      <li><a href="https://github.com/roslindesiredziele-hash/Kanban-Board">Kanban-Board</a>: an Express and SQLite backend with users, projects and memberships, where project creation is transactional. The MVP is still in progress.</li>
+      <li><a href="https://github.com/roslindesiredziele-hash/cvrptw">cvrptw</a>: an early C++ prototype for a planned bachelor’s thesis on vehicle routing with time windows. It contains initial data structures and distance calculation, not a solver.</li>
     </ul>
   </aside>
 </section>

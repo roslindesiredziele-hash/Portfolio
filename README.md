@@ -1,10 +1,12 @@
 # Personal Portfolio
 
-The source for the live portfolio at [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/). It presents my C++-focused software engineering profile, completed projects, technical interests, education, and Summer 2027 internship objective.
+Source for the live portfolio: [roslindesiredziele-hash.github.io/Portfolio](https://roslindesiredziele-hash.github.io/Portfolio/).
 
-The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. The Projects section uses responsive, LinkedIn-style preview cards: a project-specific SVG thumbnail, title, stack, evidence, limitations, and a direct repository link. Project descriptions distinguish verified work from work in progress.
+The site presents my software engineering projects, technical direction, skills, education, and Summer 2027 internship objective. Its project section uses consistent visual cards: a project illustration, repository link, technology stack, evidence, and scope limitations. The Person Management System card links directly to the public `upgrade` branch and labels it as not yet merged into the repository's default `master` branch.
 
-The public presentation is aligned with my [LinkedIn profile](https://www.linkedin.com/in/roslindesziele/) and [GitHub profile](https://github.com/roslindesiredziele-hash): C++17, algorithms and data structures, testing, benchmarking, and reliable software. Systems programming, Linux, embedded development, and performance engineering are presented as areas of interest rather than established specialisations.
+The site uses plain HTML, CSS, and JavaScript. It has no framework, build step, analytics, or third-party tracking scripts. Project descriptions distinguish completed work from work in progress and avoid presenting interests as established specialisations.
+
+The public presentation is aligned with my [LinkedIn profile](https://www.linkedin.com/in/roslindesziele/) and [GitHub profile](https://github.com/roslindesiredziele-hash): C++17, algorithms and data structures, testing, benchmarking, and reliable software. Systems programming, Linux, embedded development, and performance engineering are areas I want to explore further.
 
 ## Project structure
 
@@ -13,9 +15,15 @@ Portfolio/
 ├── assets/
 │   ├── Desire_Dziele_CV.pdf
 │   ├── favicon.svg
-│   ├── og-image.png / og-image.svg
+│   ├── og-image.png
+│   ├── og-image.svg
 │   ├── fonts/
-│   └── projects/ (five SVG project previews)
+│   └── projects/
+│       ├── custom-linear-containers.svg
+│       ├── tree-museum.svg
+│       ├── sorting-benchmark-suite.svg
+│       ├── credit-card-record-matching.svg
+│       └── person-management-system.svg
 ├── index.html
 ├── script.js
 ├── styles.css
@@ -42,14 +50,11 @@ GitHub Pages publishes the repository root from the `master` branch:
 2. Check the Pages deployment in the repository's **Actions** tab.
 3. Verify the published site and its assets at the URL above.
 
-## Project previews
-
-The five project thumbnails are original, local SVG assets in `assets/projects/`. They are decorative summaries; each card also has descriptive alternative text and a text link to the source repository. The cards collapse to a single-column layout on tablet and mobile widths.
-
 ## Accessibility
 
 - A skip link lets keyboard users bypass navigation.
-- The mobile menu exposes `aria-expanded` and uses `aria-controls`.
+- The mobile menu exposes `aria-expanded` and `aria-controls`.
 - Navigation remains visible if JavaScript is unavailable; the collapsible menu is enabled only after its handlers initialize.
 - Pressing `Escape` closes an open mobile menu and returns focus to the Menu button.
+- Project illustrations have descriptive alternative text.
 - Visible keyboard focus styles and reduced-motion preferences are respected.

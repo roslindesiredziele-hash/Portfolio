@@ -4,21 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Désiré Roslin Dziele | Software Engineering Portfolio</title>
-<meta name="description" content="Computer Science student at the University of Łódź seeking a Summer 2027 software engineering internship. Interested in C++, algorithms, memory management, performance and reliable software.">
-<meta name="theme-color" content="#f4f6f3">
+<meta name="description" content="Computer Science student at the University of Łódź seeking a Summer 2027 software engineering internship. C++, algorithms, testing and reproducible benchmarks, with every project's evidence and limits written down.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f6f3">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0f1a22">
 <link rel="canonical" href="https://roslindesiredziele-hash.github.io/Portfolio/">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/fraunces-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:title" content="Désiré Roslin Dziele | Software Engineering Portfolio">
-<meta property="og:description" content="Software engineering projects presented with evidence, testing, measured results and known limitations.">
+<meta property="og:description" content="Software projects presented with evidence, tests, measured results and known limitations.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://roslindesiredziele-hash.github.io/Portfolio/">
-<meta property="og:image" content="https://roslindesiredziele-hash.github.io/Portfolio/assets/og-image.svg">
-<meta property="og:image:type" content="image/svg+xml">
-<meta property="og:image:alt" content="Désiré Roslin Dziele — software engineering, C++, algorithms, testing and reliability">
+<meta property="og:image" content="https://roslindesiredziele-hash.github.io/Portfolio/assets/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Software I can test, explain and defend. Désiré Roslin Dziele, C++, algorithms, testing and benchmarking.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Désiré Roslin Dziele | Software Engineering Portfolio">
-<meta name="twitter:description" content="Software engineering projects presented with evidence, testing, measured results and known limitations.">
-<meta name="twitter:image" content="https://roslindesiredziele-hash.github.io/Portfolio/assets/og-image.svg">
+<meta name="twitter:description" content="Software projects presented with evidence, tests, measured results and known limitations.">
+<meta name="twitter:image" content="https://roslindesiredziele-hash.github.io/Portfolio/assets/og-image.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Désiré Roslin Dziele","url":"https://roslindesiredziele-hash.github.io/Portfolio/","alumniOf":{"@type":"CollegeOrUniversity","name":"University of Łódź"},"knowsAbout":["C++","Algorithms","Data structures","Software testing"],"sameAs":["https://github.com/roslindesiredziele-hash","https://www.linkedin.com/in/roslindesiredziele/"]}
+</script>
+<script>document.documentElement.classList.add("js");</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -43,14 +51,19 @@
 
 <section class="hero wrap" id="top">
   <div class="hero-text">
+    <p class="tagline">Software I can test, explain and defend.</p>
     <h1>C++ · Algorithms · Reliable Software</h1>
-    <p class="lead">I’m a Computer Science student at the University of Łódź, building my software engineering foundations through projects in C++, algorithms, data structures, and application development. I’m seeking a paid Summer 2027 software engineering internship, particularly in C++ or systems-oriented development.</p>
+    <p class="lead">I’m a Computer Science student at the University of Łódź, building my software engineering foundations through projects in C++, algorithms, data structures and application development. I’m seeking a paid Summer 2027 software engineering internship, particularly in C++ or systems-oriented development.</p>
+    <div class="cells" aria-hidden="true">
+      <span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span class="filled"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
     <p class="actions">
       <a class="btn primary" href="#projects">Read the evidence</a>
       <a class="btn" href="assets/Desire_Dziele_CV.pdf" download>Download CV (PDF)</a>
       <a class="btn" href="#contact">Get in touch</a>
     </p>
   </div>
+
   <dl class="facts" aria-label="At a glance">
     <div><dt>Looking for</dt><dd>Internship in Summer 2027, or a part-time role earlier</dd></div>
     <div><dt>Focus</dt><dd>C++ and algorithms, memory and resource management, software testing, performance measurement, backend development</dd></div>
@@ -65,8 +78,8 @@
   <h2 id="h-direction">Technical direction</h2>
   <div class="prose">
     <p>What interests me most about programming is understanding how software works internally: why an implementation behaves as it does, where it can fail, and which design choices make it more reliable.</p>
-    <p>Most of my project work has focused on C++17: custom linear containers, tree structures, sorting algorithms, and record matching. These projects have involved resource ownership, copy and move semantics, algorithmic complexity, automated testing, and reproducible benchmarking.</p>
-    <p>I have also developed a full-stack application using Angular, TypeScript, Express.js, and SQLite. My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. Systems-oriented development, Linux, embedded software, and performance engineering are interests I want to explore further, not specialisations I claim already.</p>
+    <p>Most of my project work has focused on C++17: custom linear containers, tree structures, sorting algorithms and record matching. These projects involve resource ownership, copy and move semantics, algorithmic complexity, automated testing and reproducible benchmarking.</p>
+    <p>I have also built a full-stack application with Angular, TypeScript, Express.js and SQLite. My approach is to understand the problem, implement deliberately, test edge cases, measure performance where relevant, and improve based on evidence. Systems-oriented development, Linux, embedded software and performance engineering are interests I want to explore further, not specialisations I claim already.</p>
   </div>
 </section>
 
@@ -76,62 +89,93 @@
 
   <article class="record">
     <header>
+      <p class="index" aria-hidden="true">01</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/Custom-Linear-Containers">Custom-Linear-Containers</a></h3>
       <p class="stack">C++17, CMake, Catch2, CTest, GitHub Actions</p>
     </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>A dynamic array and a linked list that own their memory correctly.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five semantics, deep-copy and move operations, custom iteration, documented exception-safety guarantees, and operations including searching, reversal, rotation, and range erasure. Catch2 tests run through CTest, with CI on Ubuntu and Windows.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>Stores <code>int</code> only; templates are my next step. AddressSanitizer runs locally and is not yet part of CI.</dd></div>
-    </dl>
+    <div class="body">
+      <ul class="proof" aria-label="Key facts">
+        <li>78 test cases</li><li>241 assertions</li><li>Ubuntu and Windows CI</li><li>Releases v1.0.0 and v1.1.0</li>
+      </ul>
+      <dl>
+        <div class="row"><dt>Claim</dt><dd>A dynamic array and a linked list that own their memory correctly.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five with deep-copy and move operations, documented exception-safety guarantees, and, on the dynamic array, pointer-based iterators, searching, reversal, rotation and range erasure. Catch2 tests run through CTest.</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>Stores <code>int</code> only; templates are my next step. The linked list has no iterators. AddressSanitizer runs locally and is not yet part of CI.</dd></div>
+      </dl>
+    </div>
   </article>
 
   <article class="record">
     <header>
+      <p class="index" aria-hidden="true">02</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/sorting-benchmark-suite">sorting-benchmark-suite</a></h3>
       <p class="stack">C++17, Python, Matplotlib, CMake</p>
     </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>Six sorting algorithms and <code>std::sort</code> compared fairly across five kinds of input.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Random, sorted, reversed, nearly sorted and duplicate-heavy inputs. Fixed seeds, warm-up runs, rotated execution order, median and interquartile-range analysis, and correctness checks. Automated tests and CI.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>Bubble and insertion sort stop at 10,000 elements. The full benchmark is not run in CI, and the timings belong to the machine that produced them.</dd></div>
-    </dl>
+    <div class="body">
+      <ul class="proof" aria-label="Key facts">
+        <li>5 input types</li><li>up to 1,000,000 elements</li><li>median and IQR</li><li>MIT licence</li>
+      </ul>
+      <dl>
+        <div class="row"><dt>Claim</dt><dd>Six sorting algorithms and <code>std::sort</code> compared fairly across five kinds of input.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Random, sorted, reversed, nearly sorted and duplicate-heavy inputs. Fixed seeds, warm-up runs, rotated execution order, and every output checked against a sorted copy outside the timed region. Automated tests and CI.</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>Bubble and insertion sort stop at 10,000 elements. The full benchmark is not run in CI, and the timings belong to the machine that produced them.</dd></div>
+      </dl>
+    </div>
   </article>
 
   <article class="record">
     <header>
-      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
-      <p class="stack">C++17, Catch2, CMake, GitHub Actions</p>
-    </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>Rebuilds 16-digit card records from two partial dumps, comparing merge sort with counting sort.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Implemented Merge Sort and a Counting Sort approach over a fixed key range. Input validation and tests cover matching behaviour, duplicate keys, empty input, and missing data. Benchmark preflight checks that both approaches produce equivalent results.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>The course data is not in the repository, so the benchmark needs the course files to run.</dd></div>
-    </dl>
-  </article>
-
-  <article class="record">
-    <header>
+      <p class="index" aria-hidden="true">03</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/Tree-Museum">Tree-Museum</a></h3>
       <p class="stack">C++17, CMake, Python</p>
     </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>Binary search trees, AVL trees and ternary trees measured against <code>std::set</code>.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five on all three trees, invariant checks after every operation in the tests, and all four AVL rotation cases covered. A fixed seed is written into every CSV row; timing uses <code>std::chrono</code> in a Release build, with CI and a reproducible-benchmark workflow.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>Ternary-tree deletion is not implemented. The balanced variants need all keys in advance, so they are not comparable to an online balanced tree. Keys are sequential integers only.</dd></div>
-    </dl>
+    <div class="body">
+      <ul class="proof" aria-label="Key facts">
+        <li>4 AVL rotation cases tested</li><li>fixed seed in every CSV row</li><li>Release build and CI</li>
+      </ul>
+      <dl>
+        <div class="row"><dt>Claim</dt><dd>Binary search trees, AVL trees and ternary trees measured against <code>std::set</code>.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Rule of Five on all three trees, invariant checks after every operation in the tests, timing with <code>std::chrono</code> in a Release build, and a reproducible-benchmark workflow in CI.</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>Ternary-tree deletion is not implemented. The balanced variants need all keys in advance, so they are not comparable to an online balanced tree. Keys are sequential integers only.</dd></div>
+      </dl>
+    </div>
   </article>
 
   <article class="record">
     <header>
+      <p class="index" aria-hidden="true">04</p>
+      <h3><a href="https://github.com/roslindesiredziele-hash/credit-card-record-matching">credit-card-record-matching</a></h3>
+      <p class="stack">C++17, Catch2, CMake, GitHub Actions</p>
+    </header>
+    <div class="body">
+      <ul class="proof" aria-label="Key facts">
+        <li>Merge sort vs counting sort</li><li>identical-result preflight</li><li>CI and MIT licence</li>
+      </ul>
+      <dl>
+        <div class="row"><dt>Claim</dt><dd>Rebuilds 16-digit card records from two partial dumps, comparing merge sort with counting sort.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Merge sort and a counting-sort approach over a fixed key range. Tests cover matching behaviour, duplicate keys and empty input, and a benchmark preflight checks that both approaches produce the same result before timing.</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>The course data is not in the repository, so the benchmark needs the course files to run.</dd></div>
+      </dl>
+    </div>
+  </article>
+
+  <!-- This card describes the upgraded app (pets, authentication, filters). Publish it only after the upgrade is merged and its tests pass; until then use the previous wording. -->
+  <article class="record">
+    <header>
+      <p class="index" aria-hidden="true">05</p>
       <h3><a href="https://github.com/roslindesiredziele-hash/person-management-system">person-management-system</a></h3>
       <p class="stack">Angular, Express.js, SQLite, TypeScript, Vitest</p>
     </header>
-    <dl>
-      <div class="row"><dt>Claim</dt><dd>A full-stack CRUD application with a tested REST API.</dd></div>
-      <div class="row evidence"><dt>Evidence</dt><dd>Create, list, search, paginate, edit and delete in the Angular interface. Backend tests with Vitest and Supertest run against an in-memory SQLite database; Angular interaction tests and CI cover the rest.</dd></div>
-      <div class="row limits"><dt>Limits</dt><dd>A learning project: no authentication, and only the people table is exposed through the API.</dd></div>
-    </dl>
+    <div class="body">
+      <ul class="proof" aria-label="Key facts">
+        <li>REST API for people and pets</li><li>token authentication</li><li>filters and pagination</li><li>responsive interface</li>
+      </ul>
+      <dl>
+        <div class="row"><dt>Claim</dt><dd>A full-stack application for people and their pets, with a tested REST API.</dd></div>
+        <div class="row evidence"><dt>Evidence</dt><dd>Angular interface to create, search, filter, sort, paginate, edit and delete; tables become cards on small screens. Express API with Bearer-token sign-in and server-side filtering. Backend tests with Vitest and Supertest against an in-memory SQLite database, Angular interaction tests, and CI.</dd></div>
+        <div class="row limits"><dt>Limits</dt><dd>A learning project: any signed-in user can change any record, registration is open by default, and the interface filters in the browser while the API also supports server-side filters.</dd></div>
+      </dl>
+    </div>
   </article>
 
   <aside class="unfinished" aria-labelledby="h-wip">
@@ -145,13 +189,13 @@
 
 <section class="wrap block" id="method" aria-labelledby="h-method">
   <h2 id="h-method">How I work</h2>
-  <ul class="method">
+  <ol class="method">
     <li><strong>Understand the problem.</strong> I clarify what needs to be solved and identify the mechanisms that determine how a solution should behave.</li>
     <li><strong>Build incrementally.</strong> I implement one manageable part, test it, and use what I learn to guide the next step.</li>
     <li><strong>Trust evidence.</strong> I investigate failures, check edge cases, and use tests or measurements to support conclusions.</li>
-    <li><strong>Keep the objective in view.</strong> I aim for enough understanding and quality to meet the goal without spending effort polishing details that do not improve the result.</li>
+    <li><strong>Keep the objective in view.</strong> I aim for enough understanding and quality to meet the goal without polishing details that do not improve the result.</li>
     <li><strong>Reliable over clever.</strong> I want to build dependable software that solves practical problems.</li>
-  </ul>
+  </ol>
 </section>
 
 <section class="wrap block" id="skills" aria-labelledby="h-skills">
@@ -159,7 +203,7 @@
   <div class="skills">
     <div>
       <h3>Used in my projects</h3>
-      <p>C++17, Python, TypeScript, JavaScript, SQL. Data structures, algorithms, object-oriented programming, RAII, Rule of Five, copy and move semantics, memory and resource ownership. CMake, CTest, Catch2, Git, GitHub Actions, Linux (WSL), GDB, Angular, Express.js, SQLite, Vitest, Supertest, and Matplotlib.</p>
+      <p>C++17, Python, TypeScript, JavaScript, SQL. Data structures, algorithms, object-oriented programming, RAII, Rule of Five, copy and move semantics, memory and resource ownership. CMake, CTest, Catch2, Git, GitHub Actions, Linux (WSL), GDB, Angular, Express.js, SQLite, Vitest, Supertest and Matplotlib.</p>
     </div>
     <div>
       <h3>From coursework</h3>
@@ -175,21 +219,20 @@
 <section class="wrap block" id="background" aria-labelledby="h-background">
   <h2 id="h-background">Background</h2>
   <ul class="plain">
-    <li><strong>University of Łódź.</strong> B.Sc. in Computer Science (full-time, taught in English), expected around 2028. I completed and defended the Algorithms I course projects in November 2026 and received the highest grade, 5.</li>
-    <li><strong>Université de Lorraine, Nancy.</strong> Erasmus+ exchange in the L2 Informatique programme, January–June 2027.</li>
+    <li><strong>University of Łódź.</strong> B.Sc. in Computer Science (full-time, taught in English), expected around 2028. I defended the Algorithms I course projects in November 2026 and received a 5 for them.</li>
+    <li><strong>Université de Lorraine, Nancy.</strong> Erasmus+ exchange in the L2 Informatique programme, January to June 2027.</li>
     <li><strong>Languages.</strong> French is my first language. English: IELTS overall 7.0 (British Council, June 2025).</li>
   </ul>
 </section>
 
 <section class="wrap block" id="contact" aria-labelledby="h-contact">
   <h2 id="h-contact">Contact</h2>
-  <p class="prose">I tailor my CV to each role, so this portfolio includes my current software engineering version. I can provide a role-specific version when needed.</p>
+  <p class="prose">I tailor my CV to each role. This page offers my current software engineering version, and I can send a role-specific one on request.</p>
   <ul class="plain contact">
     <li><a href="assets/Desire_Dziele_CV.pdf" download>Download my CV (PDF)</a></li>
     <li><a href="mailto:roslindesiredziele@gmail.com">roslindesiredziele@gmail.com</a></li>
     <li><a href="https://www.linkedin.com/in/roslindesiredziele/">LinkedIn</a></li>
     <li><a href="https://github.com/roslindesiredziele-hash">GitHub</a></li>
-    <li><a href="https://roslindesiredziele-hash.github.io/Portfolio/">Portfolio</a></li>
   </ul>
 </section>
 
@@ -197,7 +240,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>© 2026 Désiré Roslin Dziele. Built with plain HTML, CSS, and JavaScript; no trackers.</p>
+    <p>© 2026 Désiré Roslin Dziele. Plain HTML, CSS and JavaScript; no trackers.</p>
   </div>
 </footer>
 

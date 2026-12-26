@@ -1,29 +1,44 @@
 (function () {
   var button = document.getElementById("menuBtn");
   var nav = document.getElementById("siteNav");
-  if (!button || !nav) { return; }
 
   function setOpen(open) {
     nav.classList.toggle("open", open);
     button.setAttribute("aria-expanded", open ? "true" : "false");
   }
 
-  button.addEventListener("click", function () {
-    setOpen(button.getAttribute("aria-expanded") !== "true");
-  });
+  if (button && nav) {
+    button.addEventListener("click", function () {
+      setOpen(button.getAttribute("aria-expanded") !== "true");
+    });
+    nav.addEventListener("click", function (event) {
+      if (event.target.tagName === "A") { setOpen(false); }
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") { setOpen(false); }
+    });
+  }
 
-  nav.addEventListener("click", function (event) {
-    if (event.target.closest("a")) { setOpen(false); }
-  });
+  // Mark the navigation link of the section that is currently in view.
+  var links = nav ? Array.prototype.slice.call(nav.querySelectorAll("a[href^='#']")) : [];
+  if (links.length && "IntersectionObserver" in window) {
+    var byId = {};
+    links.forEach(function (link) { byId[link.getAttribute("href").slice(1)] = link; });
 
-  document.addEventListener("keydown", function (event) {
-    if (event.key === "Escape" && button.getAttribute("aria-expanded") === "true") {
-      setOpen(false);
-      button.focus();
-    }
-  });
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        var link = byId[entry.target.id];
+        if (!link) { return; }
+        if (entry.isIntersecting) {
+          links.forEach(function (other) { other.removeAttribute("aria-current"); });
+          link.setAttribute("aria-current", "true");
+        }
+      });
+    }, { rootMargin: "-35% 0px -55% 0px" });
 
-  // Collapse the mobile menu only after its controls are initialized.
-  // If JavaScript is unavailable, the navigation links stay visible.
-  document.documentElement.classList.add("nav-enhanced");
+    Object.keys(byId).forEach(function (id) {
+      var section = document.getElementById(id);
+      if (section) { observer.observe(section); }
+    });
+  }
 })();
